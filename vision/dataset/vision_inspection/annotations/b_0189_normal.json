@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "sample_id": "b_0189_normal",
+  "episode_id": "ep_20260414",
+  "task_type": "vision_inspection",
+  "split": "unassigned",
+  "created_at": "2026-04-14T01:55:34Z",
+  "dataset_name": "vision_kit_v1",
+  "dataset_source": "manual_inspection",
+  "robot": null,
+  "cameras": [
+    {
+      "camera_id": "cam_0",
+      "name": "top",
+      "mount_position": "top",
+      "resolution": [
+        640,
+        480
+      ],
+      "fps": null,
+      "intrinsics": null,
+      "extrinsics": null
+    },
+    {
+      "camera_id": "cam_1",
+      "name": "side",
+      "mount_position": "side",
+      "resolution": [
+        640,
+        480
+      ],
+      "fps": null,
+      "intrinsics": null,
+      "extrinsics": null
+    }
+  ],
+  "lights": [],
+  "environment": null,
+  "objects": [
+    {
+      "object_id": "obj_0189",
+      "category": "inspection_target",
+      "instance_name": "b",
+      "material": null,
+      "dimensions_mm": null,
+      "mass_g": null,
+      "color": null,
+      "defect_type": null,
+      "defect_description": null,
+      "is_defective": false
+    }
+  ],
+  "step": {
+    "step_index": 0,
+    "observation": {
+      "timestamp": "2026-04-14T01:55:34Z",
+      "image_paths": [
+        "dataset/vision_inspection/images/b_0189_normal_top.jpg",
+        "dataset/vision_inspection/images/b_0189_normal_side.jpg"
+      ],
+      "depth_paths": [],
+      "pointcloud_paths": [],
+      "joint_positions": null,
+      "joint_velocities": null,
+      "joint_torques": null,
+      "ee_pose": null,
+      "object_pose_2d": null,
+      "object_pose_3d": null,
+      "detections_2d": [],
+      "force_sensor": null,
+      "tactile_sensor": null,
+      "imu": null,
+      "gripper_open_ratio": null,
+      "custom": {}
+    },
+    "action": {
+      "timestamp": "2026-04-14T01:55:34Z",
+      "action_type": "none",
+      "joint_position_cmd": null,
+      "joint_velocity_cmd": null,
+      "joint_torque_cmd": null,
+      "ee_pose_cmd": null,
+      "gripper_cmd": null,
+      "discrete_cmd": null,
+      "policy_source": null,
+      "custom": {}
+    },
+    "outcome": {
+      "timestamp": "2026-04-14T01:55:34Z",
+      "result": "success",
+      "reward": null,
+      "task_score": null,
+      "quality_score": null,
+      "defect_detected": null,
+      "predicted_label": null,
+      "ground_truth_label": null,
+      "error_message": null,
+      "metrics": {}
+    }
+  },
+  "annotations": [],
+  "tags": [],
+  "custom": {}
+}
